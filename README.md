@@ -8,7 +8,7 @@ I am an Electronics and Communication Engineering graduate from Annamacharya Uni
 
 ### 🛠️ Technical Skills
 
-* **Programming Languages         :**        C, C++, Embedded C, Data Structures & Algorithms (DSA)
+* **Programming Languages         :** C, C++, Embedded C, Data Structures & Algorithms (DSA)
 * **Microcontrollers & Processors :** ARM7 (LPC2129), ESP32
 * **Communication Protocols       :** UART, I2C, SPI, CAN
 * **Operating Systems             :** Embedded Linux Basics, RTOS Fundamentals
